@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=RITAM%20PAINE&fontSize=52&fontAlignY=38&desc=Developer%20%E2%80%A2%20Gamer%20%E2%80%A2%20Creator&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=RITAM&fontSize=52&fontAlignY=38&desc=Developer%20%E2%80%A2%20Gamer%20%E2%80%A2%20Creator&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+premium+web+apps+%F0%9F%9A%80;Free+Fire+%26+Minecraft+Player+%F0%9F%8E%AE;Automation+%26+AI+Tools+Creator+%E2%9A%A1;Dreaming+big%2C+building+an+empire+%F0%9F%91%91" />
 
@@ -16,11 +16,11 @@
 
 ## ✨ About Me
 
-> **Hi, I'm Ritam Paine** — a passionate developer, gamer and creator from **Khatra, West Bengal, India** 🇮🇳
+> **Hi, I'm Ritam** — a passionate developer, gamer and creator from **India** 🇮🇳
 
 - 🔭 Building **premium web apps, automation tools & AI-powered projects**
 - 🎮 **Free Fire Player** — UID `2815278904` · ⛏️ **Minecraft Player**
-- 📺 Creator of **BindaasOP** — Free Fire gameplay & Shorts
+- 📺 Creator — Free Fire gameplay & Shorts
 - 🌱 Learning **advanced backend, APIs, cloud databases & AI**
 - 💬 Ask me about **JavaScript, Python, Termux & Automation**
 - ⚡ Fun fact: I build powerful tools right from my phone!
@@ -84,8 +84,6 @@
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-ritam__2024__0-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ritam_2024_0/)
-[![YouTube](https://img.shields.io/badge/YouTube-BindaasOP-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bindaasop)
 [![GitHub](https://img.shields.io/badge/GitHub-ritampaine75--debug-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ritampaine75-debug)
 
 <br/>
