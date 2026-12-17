@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&text=RITAM&fontSize=52&fontAlignY=38&desc=Developer%20%E2%80%A2%20Gamer%20%E2%80%A2%20Creator&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+premium+web+apps+%F0%9F%9A%80;Free+Fire+%26+Minecraft+Player+%F0%9F%8E%AE;Automation+%26+AI+Tools+Creator+%E2%9A%A1;Dreaming+big%2C+building+an+empire+%F0%9F%91%91" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+premium+web+apps+%F0%9F%9A%80;Free+Fire+%26+Minecraft+Player+%F0%9F%8E%AE;Automation+%26+AI+Tools+Creator+%E2%9A%A1" />
 
 <br/>
 
@@ -89,7 +89,6 @@
 <br/>
 
 ### 🚩 JAY SHREE RAM 🚩
-### *Dreaming big 💼 and building an empire 🚀*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=gradient&customColorList=6,11,20" width="100%" />
 
